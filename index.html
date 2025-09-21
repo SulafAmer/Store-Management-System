@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store Management System</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ <section class="p-3">
+    <div class="w-75 mx-auto">
+        <h1 class="text-center mb-3 ">Store Management System</h1>
+        <div class="form-floating mb-3">
+            <input oninput="validateForm(this)" type="text" class=" form-control border-0 border-bottom shadow-none" id="productName" placeholder="Product name">
+            <label for="productName">Product name</label>
+
+        </div>
+            <div class="form-floating mb-3">
+            <input oninput="validateForm(this)" type="number" class=" form-control border-0 border-bottom shadow-none" id="productPrice" placeholder="Product price">
+            <label for="productPrice">Product price</label>
+
+        </div>
+         <div class="form-floating mb-3">
+            <input oninput="validateForm(this)" type="text" class=" form-control border-0 border-bottom shadow-none" id="productCategory" placeholder="Product category">
+            <label for="productCategory">Product category</label>
+
+        </div>
+         <div class="form-floating mb-3">
+            <input oninput="validateForm(this)" type="text" class=" form-control border-0 border-bottom shadow-none" id="productDesc" placeholder="Product description">
+            <label for="productDesc">Product description</label>
+
+        </div>
+         <div class="form-floating mb-3">
+            <input oninput="validateForm(this)" type="file" class=" form-control border-0 border-bottom shadow-none" id="productimg" placeholder="Product image">
+            <label for="productimg">Product image</label>
+
+        </div>
+        <div id="addBtn" class="btn btn-primary" onclick="addProduct()">Add product</div>
+        <div id="saveBtn" class="btn btn-success d-none" onclick="saveUpdates()">Save</div>
+
+    </div>
+
+ </section>   
+ <section class="p-3 mx-auto w-75">
+    <input type="search" class="form-control my-3" placeholder="search..." id="searchInput" oninput="searchProduct()">
+    <div id="rowData" class="row g-3">
+       
+    </div>
+ </section>
+
+
+
+
+
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>    
+</body>
+</html>
